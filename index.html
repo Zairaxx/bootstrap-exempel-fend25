@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-primary navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Min Webbplats</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="#" class="nav-link">Hem</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Tjänster</a></li>
+          <li class="nav-item"><a href="#" class="nav-link">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-light text-center py-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Hej Bootstrap!</h1>
+      <p class="lead">Bygg responsiva sidor snabbt och enkelt.</p>
+      <a href="#" class="btn btn-primary btn-lg">Kom igång</a>
+    </div>
+  </section>
+
+  <!-- Grid + Cards -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://picsum.photos/400/200" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Komponenter</h5>
+            <p class="card-text">Bootstrap kommer med färdiga kort, knappar och navigationer.</p>
+            <a href="#" class="btn btn-outline-primary">Läs mer</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://picsum.photos/401/200" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Grid-system</h5>
+            <p class="card-text">Responsivt 12-kolumnssystem för flexibla layouter.</p>
+            <a href="#" class="btn btn-outline-primary">Läs mer</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://picsum.photos/402/200" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Utilities</h5>
+            <p class="card-text">Små klasser för snabb styling utan extra CSS.</p>
+            <a href="#" class="btn btn-outline-primary">Läs mer</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alert + Footer -->
+  <div class="container text-center mb-5">
+    <div class="alert alert-success" role="alert">
+      🎉 Bootstrap är enkelt att komma igång med!
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <small>&copy; 2025 Min Webbplats</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
