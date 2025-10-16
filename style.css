@@ -1,0 +1,13 @@
+.big-box {
+    height:200px;
+    background-color:black;
+    display:flex;
+    gap:4px;
+    padding:8px;
+}
+
+.small-box {
+    height:50px;
+    background-color: aquamarine;
+    border:1px solid black;
+}
